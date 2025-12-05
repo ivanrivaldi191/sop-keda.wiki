@@ -1,3 +1,5 @@
+- [[HOME]]
+
 - Env: ERP1, vX.Y.Z
 - Role: [User Roles]
 - TC: x/x executed, x PASS, x FAIL

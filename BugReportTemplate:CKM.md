@@ -1,3 +1,5 @@
+- [[Home]]
+
 ### 1. Key Information
 - Title: [Singkat, jelas – contoh: Time Off: OT >12 jam tetap bisa disubmit]
 - Module: [Time Off / Payroll / Inventory / dsb.]

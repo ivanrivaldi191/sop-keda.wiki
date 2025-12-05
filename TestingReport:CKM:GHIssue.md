@@ -6,10 +6,10 @@
 - TM/Test Case: [link]
 
 - Test Case IDs:
- - TEST_CASEID - [PASS/FAIL]
+  - TEST_CASEID - [PASS/FAIL]
 
 - Bugs / Defects:
- - #Issue
+  - #Issue
 
 
 example
@@ -22,8 +22,8 @@ example
 - TM/Test Case: [(Inventory)[link]](https://www.testrail.com/blog/requirements-traceability-matrix/)
 
 - Test Case IDs:
- - TEST_CASEID - [PASS/FAIL]
+  - TEST_CASEID - [PASS/FAIL]
 
 - Bugs / Defects:
- - #123
+  - #123
 ```

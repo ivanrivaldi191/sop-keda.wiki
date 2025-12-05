@@ -1,7 +1,8 @@
 GitHub Issue Template ‐ CKM (NON‐BRD)
 ---
 
-[[Home]]
+- [[Home]]
+- [[BRD|GHIssueTemplate:CKM:BRD]] 
 
 ### 🔹 MINOR CHANGE REQUEST – CKM
 

@@ -123,7 +123,7 @@ example
 
 - Dev: `~0.5` day(s)  
 - QA: `~0.5 ` day(s)  
-- Target release: `[W1 December/ 5/12/2025]`  
+- Target release: `[W1 December/ yyyy-MM-dd]`  
 
 Label suggestion:  
 - `type:medium-change` `area:account.move` `priority:medium`

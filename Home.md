@@ -1,5 +1,6 @@
 Welcome to the KeDA SOP Prototype wiki!
 
 ## CKM
-- [[GitHub Issue Template ‐ CKM (NON-BRD)]]
+### GitHub Issue Template
+- [[Non-BRD|GHIssueTemplate CKM:Non‐BRD]]
 

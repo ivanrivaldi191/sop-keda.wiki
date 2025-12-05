@@ -9,6 +9,7 @@ Welcome to the KeDA SOP Prototype wiki!
 - [[Bug Report|BugReportTemplate:CKM]]
 
 ### Testing Report Template
+- [[GitHub Issue|TestingReport:CKM:GHIssue]]
 - [[Short|TestingReport:CKM:Short]]
 - [[Detail|TestingReport:CKM:Detailed]]
 
